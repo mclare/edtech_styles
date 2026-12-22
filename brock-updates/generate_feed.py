@@ -341,9 +341,9 @@ def process_service_alerts(feed_url, max_chars):
 
     return render_alert_banner(
         box_class="rss-box-service-alerts",
-        heading_url="https://www.brocku.ca/brock-news/",
+        heading_url="https://beacons.ai/brockuniversity",
         heading_text="Service Degradation",
-        item_url=link,
+        item_url="https://beacons.ai/brockuniversity",
         item_title=title,
         description=description,
         svg_markup=SERVICE_ALERT_SVG,
