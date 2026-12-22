@@ -599,6 +599,7 @@ def main():
 <head>
     <meta created="{gen_time_str}">
     <meta charset="UTF-8">
+    <meta refresh="3600">
     <title>Brock News &amp; Events</title>
      <style>
         /* Base styles */
