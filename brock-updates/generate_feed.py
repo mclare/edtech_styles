@@ -369,7 +369,7 @@ def process_microsoft_status(feed_url, max_chars):
 
     return render_alert_banner(
         box_class="rss-box-microsoft",
-        heading_url=ms_url,
+        heading_url="https://beacons.ai/brockuniversity",
         heading_text="Microsoft 365 Service Degradation",
         item_url=ms_url,
         item_title="There is currently an issue disrupting services like Outlook and Teams.",
